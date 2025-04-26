@@ -13,7 +13,7 @@ function App() {
           className="w-full h-full max-h-[500px] object-cover"
         />
 
-        {/* Overlay content with animation */}
+       
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
