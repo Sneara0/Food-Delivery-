@@ -6,7 +6,7 @@ function App() {
   return (
     <div className="max-w-[1140px] mx-auto p-4">
       <div className="relative max-h-[500px] rounded-2xl overflow-hidden shadow-lg">
-        {/* Background image */}
+        
         <img
           src={logos}
           alt="Delicious foods"
