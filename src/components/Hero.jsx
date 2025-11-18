@@ -15,7 +15,11 @@ function App() {
 
        
         <motion.div
+
+
+
           initial={{ opacity: 0, y: 20 }}
+          
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
           className="absolute top-0 left-0 w-full h-full bg-black/50 text-gray-200 flex flex-col justify-center items-start p-4 sm:p-8"
